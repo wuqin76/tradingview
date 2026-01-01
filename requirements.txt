@@ -1,0 +1,15 @@
+# 币安官方SDK (支持所有合约API)
+# 详见: https://github.com/binance/binance-connector-python
+
+# USDT本位合约 (USDS-M Futures)
+binance-sdk-derivatives-trading-usds-futures
+
+# 币本位合约 (COIN-M Futures) - 如需要可取消注释
+# binance-sdk-derivatives-trading-coin-futures
+
+# Flask webhook服务器
+flask==3.1.0
+requests==2.32.3
+
+# 日志和配置
+python-dotenv>=1.0.0

@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: tradingview-binance-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python spot_webhook_server.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.0
+      - key: BINANCE_API_KEY
+        sync: false
+      - key: BINANCE_API_SECRET
+        sync: false
+      - key: ENVIRONMENT
+        value: testnet
+      - key: CONTRACT_TYPE
+        value: spot
+      - key: PROXY_ENABLED
+        value: false
+      - key: LEVERAGE
+        value: 1
+      - key: POSITION_SIDE
+        value: BOTH
+      - key: MARGIN_TYPE
+        value: CROSSED
+      - key: WEBHOOK_SECRET
+        value: your_webhook_secret_here
